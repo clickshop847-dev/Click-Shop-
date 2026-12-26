@@ -82,6 +82,11 @@
     .buy-btn{width:100%;margin-top:10px;border:0;border-radius:9px;background:#7b2cbf;color:#fff;padding:9px;font-size:11px;font-weight:800;cursor:pointer}
     .buy-btn:hover{background:#61209a}
     .note{font-size:10px;color:#898393;line-height:1.5;margin-top:12px}
+    .amazon-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 18px rgba(48,25,75,.05)}
+    .amazon-card-icon{height:110px;border-radius:12px;background:linear-gradient(135deg,#f5edff,#fff0f6);display:grid;place-items:center;font-size:54px}
+    .amazon-card h3{font-size:15px;margin:0}.amazon-card p{font-size:11px;color:var(--muted);margin:0;line-height:1.5}
+    .amazon-btn{display:block;text-align:center;border-radius:9px;background:#d9d5df;color:#625a6b;padding:11px;font-size:11px;font-weight:800;cursor:not-allowed}
+    .amazon-status{font-size:11px;color:#8a4b00;background:#fff6e7;border:1px solid #f4dfb7;border-radius:10px;padding:12px;line-height:1.5}
     .newsletter{background:linear-gradient(110deg,#32134e,#7b2cbf);color:#fff;border-radius:20px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:35px}
     .newsletter h2{margin:0 0 6px;font-size:22px}
     .newsletter p{margin:0;color:#e9d9f5;font-size:12px}
@@ -216,6 +221,15 @@
       <span id="home"></span>
     </section>
 
+    <section class="section" id="amazon-picks">
+      <div class="section-head"><div><h2 class="section-title">🛒 Amazon Picks</h2><p class="section-sub">Products shared through our Amazon Associates links</p></div></div>
+      <div class="product-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+        <article class="amazon-card"><div class="amazon-card-icon">📦</div><h3>Amazon product 1</h3><p>Product details will be added after confirming the exact item. Tap through to view it on Amazon once links are enabled.</p><span class="amazon-btn" aria-disabled="true">Available after approval</span></article>
+        <article class="amazon-card"><div class="amazon-card-icon">🎁</div><h3>Amazon product 2</h3><p>Product details will be added after confirming the exact item. Tap through to view it on Amazon once links are enabled.</p><span class="amazon-btn" aria-disabled="true">Available after approval</span></article>
+      </div>
+      <p class="amazon-status">Amazon Associates application is currently under review. These product links are saved in the website file but are not activated for visitors yet. We will enable the Buy Now buttons after Amazon approval and confirmation of the product details.</p>
+    </section>
+
     <section class="newsletter">
       <div><h2>Welcome to smarter shopping!</h2><p>Browse budget-friendly discoveries from CLICK SHOP.</p></div>
       <strong>SHOP SMART. LIVE BETTER. ✨</strong>
@@ -227,10 +241,17 @@
       <div><h3>CLICK SHOP</h3><p>Your place to discover budget-friendly products and shopping inspiration. We help you explore products from partner stores; purchases and payments are completed on the partner's website.</p></div>
       <div class="footer-links"><a href="#">Home</a><a href="#categories">Categories</a><a href="#deals">Budget Deals</a><a href="mailto:hello@clickshop.example">Contact</a></div>
     </div>
-    <div class="copyright">© 2026 CLICK SHOP. All rights reserved. &nbsp;|&nbsp; Affiliate disclosure: Some links may be affiliate links. We may earn a commission on qualifying purchases at no extra cost to you.</div>
+    <div class="copyright">© 2026 CLICK SHOP. All rights reserved. &nbsp;|&nbsp; Affiliate disclosure: CLICK SHOP may earn commissions from qualifying purchases through partner links at no extra cost to customers. Amazon Associates links will be activated only after programme approval.</div>
   </footer>
   <div class="toast" id="toast" role="status"></div>
   <script>
+    // Amazon Associates links supplied by the account holder. Keep inactive until the Associates application is approved.
+    const AMAZON_ASSOCIATES_APPROVED = false;
+    const AMAZON_PRODUCTS = [
+      { name: 'Amazon product 1', url: 'https://link.amazon/B0inZrTR7' },
+      { name: 'Amazon product 2', url: 'https://link.amazon/B0a49Kc1X' }
+    ];
+    // After approval, add verified product titles and change the approval flag to true before publishing.
     const toast = document.getElementById('toast');
     let toastTimer;
     function showToast(message){
