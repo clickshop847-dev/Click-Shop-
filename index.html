@@ -1,126 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6424a8">
-<meta name="description" content="CLICK SHOP — discover products from trusted shopping partners.">
-<title>CLICK SHOP | Shop Smart. Live Better.</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#131921"><title>CLICK SHOP</title>
 <style>
-:root{--purple:#6424a8;--purple2:#8a42cf;--pink:#ef4d9b;--ink:#241b30;--muted:#71697b;--line:#eee8f4;--bg:#faf8fc;--white:#fff;--shadow:0 12px 32px #30164a12}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}
-.top{background:#30134d;color:#fff;text-align:center;padding:8px 12px;font-size:12px}
-header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 18px #21102d0d}
-.head{max-width:1200px;margin:auto;padding:13px 20px;display:flex;align-items:center;gap:16px}
-.logo{display:flex;align-items:center;gap:9px;min-width:190px}.mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--pink));display:grid;place-items:center;color:white;font-weight:900;font-size:22px}.brand{font-size:22px;font-weight:900;color:var(--purple)}.tag{font-size:9px;letter-spacing:1.4px;color:#8c8296}
-.search{flex:1;display:flex;background:#f6f2fa;border:1px solid var(--line);border-radius:12px;padding:0 12px;align-items:center}.search input{width:100%;border:0;outline:0;background:transparent;padding:13px 9px}
-.actions{display:flex;gap:5px}.action{border:0;background:#fff;border-radius:10px;padding:9px 10px;color:#51445f;font-size:12px}.action:hover{background:#f4eafa;color:var(--purple)}
-nav{border-top:1px solid var(--line);display:flex;gap:24px;overflow:auto;white-space:nowrap;padding:12px max(20px,calc((100% - 1160px)/2));font-size:13px;font-weight:bold}
-main{max-width:1200px;margin:auto;padding:22px 20px 48px}
-.hero{background:linear-gradient(115deg,#341052,#7028aa 58%,#d94b9c);border-radius:25px;padding:42px 5%;color:white;position:relative;overflow:hidden;min-height:260px;display:flex;align-items:center}
-.hero:after{content:"🛍️";position:absolute;right:8%;font-size:clamp(80px,15vw,160px);filter:drop-shadow(0 15px 12px #210b3a55);transform:rotate(-9deg)}
-.hero-copy{position:relative;z-index:1;max-width:580px}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:bold;color:#ffdfef}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:12px 0}.hero p{max-width:470px;line-height:1.6;color:#f4e8fa;font-size:14px}.primary{display:inline-block;background:#fff;color:var(--purple);padding:12px 19px;border-radius:30px;font-weight:bold;font-size:13px;margin-top:8px}
-.notice{margin:17px 0;padding:13px 15px;border:1px solid #f0d9a9;background:#fff8e9;border-radius:12px;color:#74501a;font-size:12px;line-height:1.55}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 30px}.trust div{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px;text-align:center;font-size:12px;font-weight:bold}
-.section{margin:30px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:15px}.section h2{font-size:22px;margin:0}.sub{color:var(--muted);font-size:12px;margin:5px 0 0}
-.categories{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}.cat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px 6px;text-align:center;font-size:12px;font-weight:bold}.cat b{display:block;font-size:28px;margin-bottom:7px}
-.catalog-tools{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.catalog-tools select,.catalog-tools input{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;color:var(--ink)}
-.empty{background:#fff;border:1px dashed #d8c9e6;border-radius:18px;padding:30px 20px;text-align:center}.empty .big{font-size:44px}.empty h3{margin:8px 0}.empty p{max-width:620px;margin:8px auto;color:var(--muted);font-size:13px;line-height:1.6}
-.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.product{background:#fff;border:1px solid var(--line);border-radius:15px;padding:13px}.product img{width:100%;height:160px;object-fit:contain;background:#faf7fc;border-radius:11px}.product h3{font-size:14px}.product p{font-size:12px;color:var(--muted)}.btn{border:0;border-radius:9px;padding:10px 12px;background:var(--purple);color:white;font-weight:bold;font-size:12px}.btn.secondary{background:#f1e8f8;color:var(--purple)}.btn:disabled{opacity:.45;cursor:not-allowed}
-.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.panel h3{margin-top:0}.panel p,.panel li{font-size:12px;line-height:1.6;color:var(--muted)}
-footer{background:#21152e;color:#e2d8eb;padding:30px 20px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{max-width:600px;color:#c6b9d1;font-size:11px;line-height:1.7}.footlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:12px}.copyright{max-width:1160px;margin:20px auto 0;border-top:1px solid #ffffff22;padding-top:14px;font-size:10px;color:#ad9eb9}
-.overlay{position:fixed;inset:0;background:#160b20a6;display:none;align-items:center;justify-content:center;padding:16px;z-index:50}.dialog{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:85vh;overflow:auto;padding:22px}.dialog h2{margin-top:0}.dialog p,.dialog li{font-size:13px;line-height:1.6;color:#655b6e}.close{float:right;border:0;background:#f3edf7;border-radius:50%;width:32px;height:32px}
-.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#28163a;color:white;padding:12px 17px;border-radius:25px;font-size:12px;display:none;z-index:80}
-@media(max-width:850px){.categories{grid-template-columns:repeat(4,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.head{padding:10px 12px;gap:7px;flex-wrap:wrap}.logo{min-width:0;flex:1}.brand{font-size:19px}.actions{gap:0}.action{padding:8px 6px;font-size:11px}.search{order:3;flex-basis:100%}nav{padding:11px 13px;gap:18px;font-size:12px}main{padding:14px 12px 35px}.hero{padding:28px 20px;min-height:250px}.hero-copy{max-width:75%}.hero h1{font-size:34px}.hero p{font-size:12px}.hero:after{right:-4%;font-size:90px;opacity:.7}.trust{gap:6px}.trust div{padding:10px 5px;font-size:9px}.categories{grid-template-columns:repeat(4,1fr);gap:7px}.cat{padding:12px 4px;font-size:10px}.cat b{font-size:24px}.section h2{font-size:19px}.product-grid{gap:9px}.product img{height:125px}.columns{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<div class="top">Welcome to CLICK SHOP · Discover products from trusted shopping partners</div>
-<header>
- <div class="head">
-  <a class="logo" href="#home"><span class="mark">C</span><span><span class="brand">CLICK SHOP</span><span class="tag">SHOP SMART. LIVE BETTER.</span></span></a>
-  <label class="search">⌕ <input id="searchInput" type="search" placeholder="Search products and categories…" aria-label="Search"></label>
-  <div class="actions">
-   <button class="action" onclick="openAccount()">👤 Account</button>
-   <button class="action" onclick="showSaved('wishlist')">♡ <span id="wishCount">0</span></button>
-   <button class="action" onclick="showSaved('cart')">🛒 <span id="cartCount">0</span></button>
-  </div>
- </div>
- <nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#catalog">Products</a><a href="#how">How it works</a><a href="#about">About</a></nav>
-</header>
-<main id="home">
- <section class="hero"><div class="hero-copy"><div class="eyebrow">SMART FINDS · SIMPLE SHOPPING</div><h1>Good finds.<br>Smarter choices.</h1><p>Explore handpicked products and continue securely to the retailer to complete your purchase.</p><a class="primary" href="#catalog">EXPLORE PRODUCTS →</a></div></section>
- <div class="notice"><strong>Affiliate notice:</strong> CLICK SHOP may earn a commission from qualifying purchases made through partner links, at no additional cost to you. Purchases, payments, delivery, returns and refunds are handled by the retailer.</div>
- <div class="trust"><div>🔎 Carefully selected links</div><div>🔐 Checkout on retailer websites</div><div>💜 Shopping discovery made simple</div></div>
- <section class="section" id="categories"><div class="section-head"><div><h2>Shop by category</h2><p class="sub">Choose a department to explore</p></div></div>
-  <div class="categories">
-   <a class="cat" href="#catalog" onclick="setCategory('Fashion')"><b>👗</b>Fashion</a><a class="cat" href="#catalog" onclick="setCategory('Beauty')"><b>💄</b>Beauty</a><a class="cat" href="#catalog" onclick="setCategory('Electronics')"><b>🎧</b>Electronics</a><a class="cat" href="#catalog" onclick="setCategory('Home')"><b>🏠</b>Home</a><a class="cat" href="#catalog" onclick="setCategory('Accessories')"><b>⌚</b>Accessories</a><a class="cat" href="#catalog" onclick="setCategory('Kitchen')"><b>🍳</b>Kitchen</a><a class="cat" href="#catalog" onclick="setCategory('All')"><b>🎁</b>All</a>
-  </div>
- </section>
- <section class="section" id="catalog"><div class="section-head"><div><h2>Products</h2><p class="sub">Only verified product entries should be published here. No demonstration listings are shown.</p></div></div>
-  <div class="catalog-tools"><input id="catalogSearch" type="search" placeholder="Search this catalogue"><select id="categoryFilter"><option value="All">All categories</option><option>Fashion</option><option>Beauty</option><option>Electronics</option><option>Home</option><option>Accessories</option><option>Kitchen</option></select><select id="sortFilter"><option value="name">Name A–Z</option></select></div>
-  <div id="productGrid" class="product-grid"></div>
-  <div id="emptyState" class="empty"><div class="big">🛍️</div><h3>Your verified product catalogue is not connected yet</h3><p>We have intentionally removed the old sample products. The two Amazon short links previously shared do not reveal verified product names, images, prices or their tracking account in this file. Add a product only after confirming its exact Amazon listing and affiliate link in Associates Central, and after the account is eligible to use the link.</p><p><strong>No invented products, prices, ratings or reviews are displayed.</strong></p></div>
- </section>
- <section class="section" id="how"><div class="section-head"><div><h2>How CLICK SHOP works</h2></div></div><div class="columns">
-  <div class="panel"><h3>🛒 Discover and save</h3><p>Browse verified product listings. Add products to your local cart or wishlist on this device. These lists are stored in this browser only and are not synchronized across devices.</p></div>
-  <div class="panel"><h3>↗ Buy from the retailer</h3><p>When an approved, verified affiliate link is configured, Buy Now opens the retailer's product page. The retailer handles checkout, payment, delivery, returns and refunds.</p></div>
- </div></section>
- <section class="section" id="about"><div class="panel"><h3>About CLICK SHOP</h3><p>CLICK SHOP is a product discovery website. It is not Amazon and does not sell, stock, ship or process payment for products. Product availability and final prices are determined by the retailer.</p></div></section>
-</main>
-<footer><div class="foot"><div><h3>CLICK SHOP</h3><p>Discover products from shopping partners. CLICK SHOP may earn commissions from qualifying purchases through affiliate links, at no extra cost to customers. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. CLICK SHOP is a participant in the Amazon Associates Programme only if and when its application is accepted and the links are used in compliance with programme rules.</p></div><div class="footlinks"><a href="#" onclick="openLegal('privacy');return false">Privacy</a><a href="#" onclick="openLegal('terms');return false">Terms</a><a href="#" onclick="openLegal('disclosure');return false">Affiliate disclosure</a><a href="mailto:clickshop.contact@example.com">Contact</a></div></div><div class="copyright">© <span id="year"></span> CLICK SHOP. All rights reserved. · Prices and availability may change on retailer websites.</div></footer>
-<div class="overlay" id="modal" role="dialog" aria-modal="true"><div class="dialog"><button class="close" onclick="closeModal()" aria-label="Close">×</button><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#17202a;font-family:Arial,sans-serif}header{background:#131921;color:white;position:sticky;top:0}.top{max-width:1200px;margin:auto;padding:13px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.logo{font-size:25px;font-weight:800}.logo b{color:#ffb900}.search{display:flex;flex:1;min-width:190px}.search input{flex:1;min-width:0;padding:12px;border:0;border-radius:6px 0 0 6px}.search button,.buy{background:#ffb900;border:0;padding:11px 14px;font-weight:bold;border-radius:0 6px 6px 0}.actions{display:flex;gap:7px}.actions button,.nav button{background:transparent;color:white;border:1px solid #66717d;border-radius:6px;padding:9px;cursor:pointer}.nav{background:#232f3e;padding:8px max(16px,calc((100% - 1200px)/2));display:flex;gap:8px;overflow:auto}.nav button{white-space:nowrap}main{max-width:1200px;margin:auto;padding:18px 16px}.hero{background:linear-gradient(115deg,#263b55,#146eb4);color:white;border-radius:13px;padding:26px;margin-bottom:15px}.hero h1{margin:0 0 8px;font-size:clamp(25px,4vw,38px)}.hero p{margin:0}.notice,.panel{background:white;border:1px solid #e0e5e9;border-radius:10px;padding:14px;margin:15px 0;line-height:1.5}.notice{background:#fff7df;border-color:#f0d58a;font-size:13px}h2{font-size:21px;margin:22px 0 12px}.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.cat{background:white;border:1px solid #e1e5e9;border-radius:10px;padding:14px 8px;font-weight:bold;cursor:pointer}.cat span{display:block;font-size:26px;margin-bottom:6px}.cat.active{border:2px solid #146eb4}.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.bar select{padding:9px;border:1px solid #ccd2d8;border-radius:6px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:13px}.card{background:white;border:1px solid #e1e5e9;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}.pic{height:165px;background:#f7f8fa;display:flex;align-items:center;justify-content:center;padding:10px}.pic img{max-width:100%;max-height:100%;object-fit:contain}.pic span{font-size:50px}.info{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}.name{font-weight:bold;line-height:1.35}.price{font-size:18px;font-weight:bold}.muted{font-size:12px;color:#66717d}.buttons{display:flex;gap:6px;margin-top:auto;flex-wrap:wrap}.buttons button{flex:1;border:0;border-radius:6px;padding:9px 6px;font-weight:bold;cursor:pointer}.buttons .buy{border-radius:6px}.cart{background:#e8eef5}.wish{background:#fff0f0}.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:9px}.form input,.form select{padding:11px;border:1px solid #cbd2d9;border-radius:6px;width:100%}.primary{margin-top:10px;background:#232f3e;color:white;border:0;border-radius:6px;padding:11px 16px;font-weight:bold}footer{background:#232f3e;color:white;text-align:center;padding:22px 15px;font-size:13px;line-height:1.6}.empty{background:white;border-radius:9px;padding:25px;text-align:center;grid-column:1/-1;color:#66717d}@media(max-width:560px){.top{gap:8px}.logo{font-size:22px}.actions{width:100%}.actions button{flex:1}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pic{height:130px}.info{padding:9px}.buttons button{font-size:11px}}
+</style></head><body>
+<header><div class="top"><div class="logo">CLICK <b>SHOP</b></div><div class="search"><input id="search" placeholder="Search products..." type="search"><button onclick="render()">Search</button></div><div class="actions"><button onclick="savedView('cart')">🛒 Cart <span id="cc">0</span></button><button onclick="savedView('wish')">♡ Wishlist <span id="wc">0</span></button></div></div><div class="nav"><button onclick="choose('All')">All products</button><button onclick="document.getElementById('cats').scrollIntoView()">Categories</button><button onclick="savedView('cart')">Cart</button><button onclick="document.getElementById('add').scrollIntoView()">Add product</button></div></header>
+<main><section class="hero"><h1>Discover what you love.</h1><p>Browse by category. Choose a product and continue to the retailer to purchase.</p></section>
+<div class="notice"><b>No CLICK SHOP login required.</b> Customers can browse, add items to a local shortlist and tap Buy Now. The retailer handles checkout, payment, delivery and returns. Affiliate disclosure: CLICK SHOP may earn commission from qualifying purchases through approved partner links. Activate affiliate links publicly only after the relevant programme approves the account.</div>
+<h2 id="cats">Shop by category</h2><div class="cats" id="catgrid"></div>
+<div class="bar"><h2 id="heading">Products</h2><select id="sort" onchange="render()"><option value="default">Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div><div class="grid" id="products"></div>
+<section class="panel" id="add"><h2 style="margin-top:0">Add a product on this device</h2><p class="muted">Enter a product name and its retailer/affiliate link. This starter version saves products in this browser only; they will not automatically appear for other visitors until added to the website files and republished.</p><div class="form"><input id="pn" placeholder="Product name *"><select id="pc"></select><input id="pp" type="number" min="0" placeholder="Price in ₹ (optional)"><input id="pi" type="url" placeholder="Image URL (optional)"><input id="pl" type="url" placeholder="Product / affiliate link *"></div><button class="primary" onclick="addProduct()">＋ Add product</button><p id="msg" class="muted"></p></section></main>
+<footer><b>CLICK SHOP</b><br>Browse freely — no account or login required. We do not take payment or fulfil orders. Check the retailer's page for current price, availability, shipping and returns.</footer>
 <script>
-/*
-  PRODUCT SETUP:
-  Add only verified products after confirming the product details and affiliate URL.
-  Never put Amazon API secret keys, Firebase service-account keys or private credentials here.
-  Example shape (replace with verified values):
-  {id:"asin", name:"Exact product title", category:"Electronics", image:"approved-image-url",
-   description:"Verified short description", affiliateUrl:"full-approved-affiliate-url"}
-*/
-const PRODUCTS = [];
-// The two previously supplied short links are retained as unverified references only.
-// Do not activate until their destination, tracking Store ID and account eligibility are verified.
-const PENDING_AMAZON_LINKS = [
- "https://link.amazon/B0inZrTR7",
- "https://link.amazon/B0a49Kc1X"
-];
-const AMAZON_LINKS_ENABLED = false; // Keep false until approval + tracking + destinations are confirmed.
-const FIREBASE_CONFIGURED = false; // Real cross-device OTP requires Firebase project configuration and testing.
-const KEY_CART='clickshop_cart_v2', KEY_WISH='clickshop_wish_v2', KEY_RECENT='clickshop_recent_v2';
-let currentCategory='All';
-const $=id=>document.getElementById(id);
-function read(key){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}}
-function write(key,val){localStorage.setItem(key,JSON.stringify(val))}
-function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
-function counts(){$('cartCount').textContent=read(KEY_CART).length;$('wishCount').textContent=read(KEY_WISH).length}
-function safeText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderProducts(){
- const q=($('catalogSearch').value||$('searchInput').value||'').trim().toLowerCase();
- let items=PRODUCTS.filter(p=>(currentCategory==='All'||p.category===currentCategory)&&(!q||(p.name+' '+p.category+' '+(p.description||'')).toLowerCase().includes(q)));
- $('productGrid').innerHTML=items.map(p=>`<article class="product"><img src="${safeText(p.image||'')}" alt="${safeText(p.name)}" loading="lazy"><h3>${safeText(p.name)}</h3><p>${safeText(p.description||'')}</p><p>${safeText(p.category||'')}</p><button class="btn secondary" onclick="addItem('${safeText(p.id)}','wish')">♡ Wishlist</button> <button class="btn secondary" onclick="addItem('${safeText(p.id)}','cart')">Add to cart</button><button class="btn" style="width:100%;margin-top:8px" onclick="buy('${safeText(p.id)}')" ${AMAZON_LINKS_ENABLED?'':'disabled'}>Buy Now</button></article>`).join('');
- $('emptyState').style.display=items.length?'none':'block';
-}
-function setCategory(c){currentCategory=c;$('categoryFilter').value=c;renderProducts()}
-function addItem(id,type){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;const k=type==='cart'?KEY_CART:KEY_WISH;let a=read(k);if(!a.includes(id))a.push(id);write(k,a);counts();toast(type==='cart'?'Added to your cart on this device.':'Added to your wishlist on this device.')}
-function buy(id){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;if(!AMAZON_LINKS_ENABLED||!p.affiliateUrl){toast('Buying is not enabled: affiliate approval and this product link must be verified first.');return}if(!/^https:\/\/(www\.)?amazon\.in\//i.test(p.affiliateUrl)&&!/^https:\/\/link\.amazon\//i.test(p.affiliateUrl)){toast('This product link has not passed the allowed retailer check.');return}window.open(p.affiliateUrl,'_blank','noopener,noreferrer');}
-function showSaved(type){const key=type==='cart'?KEY_CART:KEY_WISH;const ids=read(key);const list=ids.map(id=>PRODUCTS.find(p=>p.id===id)).filter(Boolean);openModal(`<h2>${type==='cart'?'Your cart':'Your wishlist'}</h2>${list.length?list.map(p=>`<p><strong>${safeText(p.name)}</strong></p>`).join(''):'<p>No verified products saved here yet.</p>'}<p>Saved on this device only. Cloud synchronization is not configured.</p>`)}
-function openAccount(){openModal(`<h2>Customer account</h2><p><strong>Real SMS OTP login is not active yet.</strong></p><p>This static GitHub Pages file cannot securely send or verify OTPs by itself. Firebase Authentication must be configured, authorized domains added, billing/usage settings checked, and phone sign-in tested before this feature can be called working.</p><p>Do not enter a phone number here expecting an OTP. No fake login is provided.</p>`)}
-function openLegal(type){const content={
-privacy:`<h2>Privacy policy — starter notice</h2><p>This website currently stores cart and wishlist identifiers in local browser storage on your device. It does not currently provide customer accounts or cloud synchronization. If analytics, Firebase, contact forms or other services are added, this policy must be updated to identify the data collected, purposes, retention, processors and contact details before launch.</p><p>Do not submit sensitive personal information through this static site.</p>`,
-terms:`<h2>Terms and conditions — starter notice</h2><p>CLICK SHOP is a product discovery and referral website, not the seller. Retailers control product availability, descriptions, prices, payment, shipping, returns and refunds. Verify all details on the retailer's website before purchase. This starter page is not a substitute for reviewed, jurisdiction-appropriate legal terms.</p>`,
-disclosure:`<h2>Affiliate disclosure</h2><p>CLICK SHOP may earn from qualifying purchases made through affiliate links, at no additional cost to customers. Affiliate links will only be activated after the relevant programme application and link tracking are confirmed and all programme requirements are met. A click alone does not guarantee a commission.</p>`
-};openModal(content[type]||'')}
-function openModal(html){$('modalContent').innerHTML=html;$('modal').style.display='flex'}
-function closeModal(){$('modal').style.display='none'}
-$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal()});
-$('searchInput').addEventListener('input',()=>{$('catalogSearch').value=$('searchInput').value;renderProducts();if($('searchInput').value)location.hash='catalog'});
-$('catalogSearch').addEventListener('input',renderProducts);
-$('categoryFilter').addEventListener('change',e=>{currentCategory=e.target.value;renderProducts()});
-$('sortFilter').addEventListener('change',renderProducts);
-$('year').textContent=new Date().getFullYear();counts();renderProducts();
-</script>
-</body>
-</html>
+const cats=[['Mobiles & Accessories','📱'],['Electronics','🎧'],['Fashion & Clothing','👕'],['Shoes & Footwear','👟'],['Beauty & Personal Care','💄'],['Home & Kitchen','🏠'],['Watches','⌚'],['Bags & Luggage','🎒'],['Sports & Fitness','🏋️'],['Toys & Baby Products','🧸'],['Books & Stationery','📚'],['Automotive Accessories','🚗'],['Pet Products','🐾']];
+let items=JSON.parse(localStorage.getItem('clickshop_items')||'[]'),cart=JSON.parse(localStorage.getItem('clickshop_cart')||'[]'),wish=JSON.parse(localStorage.getItem('clickshop_wish')||'[]'),category='All',view='';
+const el=id=>document.getElementById(id);
+function valid(u){try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:''}catch(e){return ''}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function save(){localStorage.setItem('clickshop_items',JSON.stringify(items));localStorage.setItem('clickshop_cart',JSON.stringify(cart));localStorage.setItem('clickshop_wish',JSON.stringify(wish));el('cc').textContent=cart.length;el('wc').textContent=wish.length}
+function init(){el('catgrid').innerHTML=cats.map(([n,ic])=>`<button class="cat ${category===n?'active':''}" onclick="choose('${n}')"><span>${ic}</span>${n}</button>`).join('');el('pc').innerHTML=cats.map(([n])=>`<option>${n}</option>`).join('')}
+function choose(c){category=c;view='';init();render()}
+function render(){let q=el('search').value.toLowerCase(),a=items.filter(p=>(category==='All'||p.cat===category)&&(!q||(p.name+' '+p.cat).toLowerCase().includes(q)));if(view==='cart')a=items.filter(p=>cart.includes(p.id));if(view==='wish')a=items.filter(p=>wish.includes(p.id));if(el('sort').value==='low')a.sort((x,y)=>(x.price||0)-(y.price||0));if(el('sort').value==='high')a.sort((x,y)=>(y.price||0)-(x.price||0));el('heading').textContent=view==='cart'?'Your shortlist cart':view==='wish'?'Your wishlist':category==='All'?'Products':category;el('products').innerHTML=a.length?a.map(p=>`<article class="card"><div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" onerror="this.remove();this.parentNode.innerHTML='<span>🛍️</span>'">`:'<span>🛍️</span>'}</div><div class="info"><div class="name">${esc(p.name)}</div><div class="muted">${esc(p.cat)}</div>${p.price?`<div class="price">₹${Number(p.price).toLocaleString('en-IN')}</div>`:'<div class="muted">Check current price at retailer</div>'}<div class="buttons"><button class="buy" onclick="buy('${p.id}')">BUY NOW ↗</button><button class="cart" onclick="toggle('cart','${p.id}')">${cart.includes(p.id)?'Remove':'＋ Cart'}</button><button class="wish" onclick="toggle('wish','${p.id}')">${wish.includes(p.id)?'♥':'♡'}</button></div></div></article>`).join(''):'<div class="empty">No products added yet. Add your first product below.</div>'}
+function addProduct(){let name=el('pn').value.trim(),cat=el('pc').value,price=el('pp').value,img=el('pi').value.trim(),link=valid(el('pl').value.trim());if(!name||!link){el('msg').textContent='Enter a product name and a valid product link.';return}if(img&&!valid(img)){el('msg').textContent='Image URL is invalid. Or leave it blank.';return}items.unshift({id:'p'+Date.now(),name,cat,price:price?Number(price):0,img:valid(img),link});save();['pn','pp','pi','pl'].forEach(x=>el(x).value='');el('msg').textContent='Added on this device. To show it to everyone, the product must also be added to the published website files.';category='All';view='';init();render()}
+function buy(id){let p=items.find(x=>x.id===id);if(p&&valid(p.link))window.open(valid(p.link),'_blank','noopener,noreferrer')}
+function toggle(type,id){let a=type==='cart'?cart:wish;a=a.includes(id)?a.filter(x=>x!==id):[...a,id];if(type==='cart')cart=a;else wish=a;save();render()}
+function savedView(v){view=v;category='All';init();render();el('heading').scrollIntoView({behavior:'smooth'})}
+el('search').addEventListener('input',()=>{view='';render()});init();save();render();
+</script></body></html>
